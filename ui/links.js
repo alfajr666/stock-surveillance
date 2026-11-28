@@ -3,11 +3,11 @@
 export const MARKET = 'equity';
 export const SITE_URLS = {
   equity: 'https://alfajr666.github.io/stock-surveillance/',
-  crypto: 'https://alfajr666.github.io/crypto-surveillance/',
+  crypto: 'https://alfajr666.github.io/crypto-survelillance/',
 };
 export const SOURCE_URLS = {
   equity: 'https://github.com/alfajr666/stock-surveillance',
-  crypto: 'https://github.com/alfajr666/crypto-surveillance',
+  crypto: 'https://github.com/alfajr666/crypto-survelillance',
 };
 export const CASE_STUDY_URLS = {
   equity: 'https://delomite.com/work/trade-surveillance-equity-simulator/',

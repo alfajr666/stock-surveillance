@@ -4,7 +4,7 @@ An interactive simulator that puts you on an exchange's market-surveillance desk
 
 **[Open the simulator](https://alfajr666.github.io/stock-surveillance/)** · [Case study](https://delomite.com/work/trade-surveillance-equity-simulator/) · model `surv-model-1.2.1`
 
-The market here is a lot-100, daily-band equity board, loosely after Indonesian market conventions, with five fictional listed companies over six sessions. A sibling simulator runs the same engine on a crypto spot venue: [crypto-surveillance](https://github.com/alfajr666/crypto-surveillance).
+The market here is a lot-100, daily-band equity board, loosely after Indonesian market conventions, with five fictional listed companies over six sessions. A sibling simulator runs the same engine on a crypto spot venue: [crypto-survelillance](https://github.com/alfajr666/crypto-survelillance).
 
 Everything runs in the browser. All accounts, companies, prices and trades are generated. Nothing here detects real manipulation, and an alert is a lead for a person to review, never a conclusion.
 
